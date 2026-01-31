@@ -1,0 +1,17 @@
+.text-center{
+    text-align: center;
+}
+
+.flex{
+    display: flexbox;
+
+}
+
+.flex-direction{
+    flex-direction: row;
+
+}
+
+.item-center{
+    text-align: center;
+}

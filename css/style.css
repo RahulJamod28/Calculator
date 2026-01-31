@@ -1,0 +1,228 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+
+body {
+    background-color: rgb(0, 128, 17);
+    overflow-x: hidden;
+    color: white;
+}
+
+
+header {
+    padding: 25px 10px;
+    text-align: center;
+    background-color: black;
+    border-bottom: 2px solid #222;
+}
+
+header h1 {
+    font-size: 34px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: white;
+}
+
+header nav {
+    margin-top: 10px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    font-weight: 500;
+}
+
+header nav a:hover {
+    text-decoration: underline;
+}
+
+.info-text p {
+    text-align: center;
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 10px;
+    color: black;
+}
+
+
+section {
+    width: 85%;
+    margin: 40px auto;
+    padding-bottom: 30px;
+    border-bottom: 2px dashed #ccc;
+}
+
+
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+    color: black;
+    border-left: 5px solid #0077ff;
+    padding-left: 10px;
+}
+
+section h3 {
+    font-size: 21px;
+    margin: 25px 0 12px;
+    color: black;
+}
+
+
+form {
+    max-width: 700px;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 12px;
+    border: 1px solid #ccc;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+
+
+label {
+    font-weight: bold;
+    font-size: 15px;
+    color: white;
+}
+
+
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    margin-bottom: 18px;
+    border-radius: 8px;
+    border: 2px solid #bbb;
+    font-size: 15px;
+    background-color: white;
+    color: black;
+}
+
+select option {
+    color: black;
+}
+
+
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #0077ff;
+    outline: none;
+    box-shadow: 0 0 6px rgba(0,119,255,0.4);
+}
+
+
+button,
+input[type="submit"],
+input[type="reset"] {
+    padding: 12px 20px;
+    background-color: #0077ff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover,
+input[type="submit"]:hover,
+input[type="reset"]:hover {
+    background-color: #005fcc;
+}
+
+
+ul {
+    margin-left: 25px;
+    line-height: 1.7;
+    font-size: 16px;
+    color: white;
+}
+
+
+footer {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 14px;
+}
+
+
+
+@media (max-width: 992px) {
+
+    section {
+        width: 92%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    section h2 {
+        font-size: 24px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header nav {
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .info-text p {
+        font-size: 15px;
+        padding: 0 10px;
+    }
+
+    section {
+        margin: 30px auto;
+    }
+
+    section h2 {
+        font-size: 20px;
+    }
+
+    section h3 {
+        font-size: 18px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    input,
+    textarea,
+    select {
+        font-size: 14px;
+    }
+
+    button,
+    input[type="submit"],
+    input[type="reset"] {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
